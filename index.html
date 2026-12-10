@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LiveMonitor</title>
+<style>
+:root{--bg:#fbfbf8;--fg:#1d2321;--muted:#56605c;--link:#0b5c4d;--rule:#d8dcd6;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#161a19;--fg:#e8ece9;--muted:#a3ada8;--link:#7fd1bd;--rule:#2f3835}}
+html{background:var(--bg)}
+body{margin:0 auto;max-width:40rem;padding:2.5rem 1.25rem 4rem;font:1.0625rem/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--fg)}
+h1{font-size:2.25rem;line-height:1.15;margin:0 0 .5rem}
+h2{font-size:1.25rem;margin:2.25rem 0 .5rem}
+p{margin:.6rem 0}
+.lead{font-size:1.2rem;color:var(--muted)}
+a{color:var(--link)}
+a:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--rule);color:var(--muted);font-size:.95rem}
+</style>
+</head>
+<body>
+<main>
+<h1>LiveMonitor</h1>
+<p class="lead">LiveMonitor records YouTube live streams on its owner’s own server and can upload each finished recording to the owner’s own YouTube channel.</p>
+
+<h2>What it does</h2>
+<p>The app watches a list of YouTube channels chosen by its owner. When one of them goes live, it saves the stream to a file on the owner’s server. If the owner turns uploads on, the app then uploads that file to the owner’s YouTube channel as a private or unlisted video. It never uploads a video as public.</p>
+
+<h2>Who uses it</h2>
+<p>LiveMonitor is a personal, single-owner tool. It is not offered to the public, and no other people sign in to it.</p>
+
+<h2>What access it asks for</h2>
+<p>When the owner signs in with Google, the app asks for one permission: to upload videos to the owner’s YouTube channel (<code>youtube.upload</code>). The app uses it only to upload the recordings described above.</p>
+
+<h2>Privacy</h2>
+<p>Read the <a href="privacy.html">privacy policy</a> to see what is stored and how to remove access.</p>
+
+<footer>
+<p>Source code: <a href="https://github.com/lucifure/livemonitor-server">github.com/lucifure/livemonitor-server</a>. Questions: open an issue there.</p>
+</footer>
+</main>
+</body>
+</html>
